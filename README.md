@@ -150,7 +150,7 @@ Habit list with per-period progress bars, streaks and a shared habit:
 
 Analytics — Habits by periodicity, Longest streak of all habits, Broken habits:
 
-![Analytics](screenshots/analytics.png)
+![Analytics](screenshots/Analytics.png)
 
 Full test suite:
 
