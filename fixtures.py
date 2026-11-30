@@ -1,5 +1,5 @@
 """Predefined habits with 4 weeks of example tracking data (test fixture).
-The assignment requires 5 predefined habits (at least one daily and one weekly) each with 4 weeks of example data. 
+The assignment requires 5 predefined habits (at least one daily and one weekly) each with 4 weeks of example data.
 The data is generated relative to "today" so streaks and analytics always look realistic, and includes intentional gaps so that broken habits and partial streaks can be observed and tested.
 """
 

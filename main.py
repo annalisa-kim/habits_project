@@ -75,7 +75,7 @@ def choose_category():
 def show_progress_bar(progress, goal, max_blocks=20):
     """
     Render a compact ■□ progress bar for the current period.
-    One block per completion when the goal is small (the usual case, e.g. ``■■■■■□□□ (5/8)``); scaled down to ``max_blocks`` blocks for large goals. 
+    One block per completion when the goal is small (the usual case, e.g. ``■■■■■□□□ (5/8)``); scaled down to ``max_blocks`` blocks for large goals.
     Handles habits without a goal and overachievement gracefully.
     """
     if goal:
@@ -251,6 +251,7 @@ def share_habit():
         print(f"✅ '{habit.name}' is now shared with {username}!")
     pause_and_return()
 
+
 def edit_habit_cli():
     """Edit an existing habit's name, category or goal.
 
@@ -282,8 +283,7 @@ def edit_habit_cli():
         if any(h.name == new_name for h in habits):
             print("⚠️ You already have a habit with that name — name unchanged.")
         else:
-            habit.name = new_name
-            
+            habit.name = new_name     
     print("Press Enter to keep the current value (for category: answer n).")
     if input(f"Category [{habit.category or '-'}] — change it? (y/n): ").lower() == "y":
         habit.category = choose_category()
@@ -299,6 +299,7 @@ def edit_habit_cli():
     print(f"\n✅ Habit updated: {habit.name} "
           f"({habit.periodicity}, goal: {habit.goal or '-'})")
     pause_and_return()
+
 
 def delete_habit_cli():
     """Delete a habit — for everyone if private, only for me if shared."""

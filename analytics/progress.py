@@ -1,6 +1,6 @@
 """Analytics module implemented with a functional programming approach.
 
-All functions in this module are pure: they take habits (and optionally areference datetime ``now``) as input and return values without mutating anystate. 
+All functions in this module are pure: they take habits (and optionally a reference datetime ``now``) as input and return values without mutating any state.
 Streaks are computed by mapping completion timestamps onto calendar
 *period indices* (days, ISO weeks, months or years) so that:
 
@@ -8,8 +8,7 @@ Streaks are computed by mapping completion timestamps onto calendar
 * several completions within the same period count only once;
 * a missed period always breaks the streak.
 """
-
-from datetime import datetime, timedelta, date
+from datetime import datetime, timedelta
 from functools import reduce
 
 
@@ -125,10 +124,8 @@ def get_current_streak(habit, now=None):
     return streak
 
 
-
 def is_broken(habit, now=None):
     """Return True if the habit missed at least one full period.
-
     A habit is broken when its last completion lies before the *previous*
     period relative to ``now`` (a habit never completed is broken as well).
     """
